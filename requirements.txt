@@ -1,0 +1,9 @@
+torch==2.14.0
+transformers==5.20.2
+aihwkit-lightning==2.1.0
+datasets==5.2.0
+wandb
+numpy
+pandas
+matplotlib
+nbformat
