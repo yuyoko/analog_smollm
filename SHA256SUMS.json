@@ -1,5 +1,5 @@
 {
-  "README.md": "48be7758826573a0f853ae575fc6b4851b87b47c010f8103f160343ea7667aa1",
+  "README.md": "63665a6e69b172dc91d7db997024e574c01a7123a18600db59b6b0bb329731e2",
   "THIRD_PARTY_LICENSES.txt": "73102118b84e9d0dd182ff068ce7e63b759a0fb2060c028849f127e7676160c2",
   "activation_extension.py": "ab769b7a6d48a4820d29d9c60c39d000ca096a02737cfd69e035e8c1df4dbb24",
   "activation_sigma_sweep.py": "d8ad1ac1ceb318720faa7c7fab028538d23aed075819d494b6d5c28f84cd9d53",
@@ -54,5 +54,9 @@
   "tests/test_pcm.py": "2ca131f05fcc59f2150b92357a5d2749af8ac1f50bf4ba669df9ef0cd4dd9628",
   "tests/test_tracking.py": "c787e3b923b98f8550e4caa56f9f585f5f1e68b5677600e3fdc2b66443bdfbf5",
   "tracking.py": "c78e23b9c7cf3a83b190c453d42e740440ee1324c0500e63f9e1e8ca9f448dd0",
-  ".gitignore": "04ef8bc594670aed6704a605dee33daeaa5f21d32c55ad26b7fc1e3bbeba271d"
+  ".gitignore": "04ef8bc594670aed6704a605dee33daeaa5f21d32c55ad26b7fc1e3bbeba271d",
+  "figures/02_gated_ffn.png": "52015f0970aac613554d1a5c0a26b71725c814eb6cd538963d39e62688bf85fd",
+  "figures/03_layer0_silu_noise.png": "cbd779ddbaa4204fb63be796df7b0fa2da43d5480a16d227610267707710e41e",
+  "figures/focus_both.png": "6b98db6d6918dd84885e985208346eb89c65031b1106468db72e8048a8348c67",
+  "figures/matched_finetuning.png": "dae559f8f2750a340cd612e414f6293d0511cfd0936337829d867cfaa3654f43"
 }
