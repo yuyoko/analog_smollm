@@ -1,5 +1,5 @@
 {
-  "README.md": "63665a6e69b172dc91d7db997024e574c01a7123a18600db59b6b0bb329731e2",
+  "README.md": "5162b2ecbf7d86a6c892bd7e825eed24c24665ab34886070ac782b4188df307c",
   "THIRD_PARTY_LICENSES.txt": "73102118b84e9d0dd182ff068ce7e63b759a0fb2060c028849f127e7676160c2",
   "activation_extension.py": "ab769b7a6d48a4820d29d9c60c39d000ca096a02737cfd69e035e8c1df4dbb24",
   "activation_sigma_sweep.py": "d8ad1ac1ceb318720faa7c7fab028538d23aed075819d494b6d5c28f84cd9d53",
@@ -15,7 +15,7 @@
   "offline_report.py": "6b67a2bf76a42fae0e7a1b925d20392f5d323179dae4732d7ef30f78e780ea3c",
   "offline_suite.py": "cddb35240994752a05b7dfd09118e536d917c4e1e71f40e7878c7b5bda4ffa6c",
   "pcm_noise.py": "402899c116c14a570900001bd569b5d9affc1d4e960613670ecc76ec8c150d14",
-  "prepare_base_corpus.py": "7b599ff7189047e6d1a3660392943684ba7aadc9df51696149e4b115f7bc26ef",
+  "prepare_base_corpus.py": "be63af30fd0194caab3bf7687b53734fde97190ccae1706743ce35fec24a4b54",
   "prepare_fineweb.py": "bdf8f620939ca24953ffbecf526def2b26b450e395b7bfba9f995905ccc6162c",
   "requirements.txt": "26575c85dbbb976721574072b563eb02ef7a601d8be5270c02f4fb2bd829d93b",
   "scripts/check_environment.py": "3c71094eed80c918f2fcbd6090ea7f9d6e260e89464b9a0b84f8fce12be55cb4",
@@ -33,7 +33,7 @@
   "scripts/run_base_fineweb_wikitext.sh": "70e4645fe981793ddea8fa150f9ba0e515b1e52d2b08b5c3b06c3b870570c198",
   "scripts/run_base_two_gpus.sh": "0539013fab95f1ae668d932afbf35b8096807969388bddaed829fd2d3862d216",
   "scripts/run_distill.sh": "19f684ca623064feeb636b055356837d0ef455e9db732aa420d863318b8ed147",
-  "scripts/run_final_submission.sh": "31c2bb8f58b01a1c29d13b584c89c1a2ad80b8ec4fdd5d33b67405dcc0ee8a5a",
+  "scripts/run_final_submission.sh": "6cbf442016d2e2873c47dde81f4c4a17eda57956bf87fb8e80b6d0c7898ceab3",
   "scripts/run_fineweb_offline.sh": "e1403301b39d0acf32b036d02006aab5eef34fa2963e8aeed5ccac1e32d2156e",
   "scripts/run_offline_suite.sh": "6c0a55e88132b5a1dee1447bce9b3e9f35c76fd1837bf52167303209f60191f7",
   "scripts/run_opd_comparison.sh": "aaceaee3e1dfbbd3fe149eea5462296e5ef02eefd3337fb7d9a977c23f6e1a9b",
@@ -54,9 +54,11 @@
   "tests/test_pcm.py": "2ca131f05fcc59f2150b92357a5d2749af8ac1f50bf4ba669df9ef0cd4dd9628",
   "tests/test_tracking.py": "c787e3b923b98f8550e4caa56f9f585f5f1e68b5677600e3fdc2b66443bdfbf5",
   "tracking.py": "c78e23b9c7cf3a83b190c453d42e740440ee1324c0500e63f9e1e8ca9f448dd0",
-  ".gitignore": "04ef8bc594670aed6704a605dee33daeaa5f21d32c55ad26b7fc1e3bbeba271d",
+  ".gitignore": "1768dc35f5247d9efa73de1ed9487f8b597b933c3ffcf9c835e10cf5211f455a",
   "figures/02_gated_ffn.png": "52015f0970aac613554d1a5c0a26b71725c814eb6cd538963d39e62688bf85fd",
   "figures/03_layer0_silu_noise.png": "cbd779ddbaa4204fb63be796df7b0fa2da43d5480a16d227610267707710e41e",
   "figures/focus_both.png": "6b98db6d6918dd84885e985208346eb89c65031b1106468db72e8048a8348c67",
-  "figures/matched_finetuning.png": "dae559f8f2750a340cd612e414f6293d0511cfd0936337829d867cfaa3654f43"
+  "figures/matched_finetuning.png": "dae559f8f2750a340cd612e414f6293d0511cfd0936337829d867cfaa3654f43",
+  "scripts/render_final_report.py": "55ca2b4b4ba8ffe74a87620ed70b463b52749d21b0c2046ffc4bde60b980158e",
+  "scripts/render_final_report.sh": "6ff6fa929e6ffdfabaaaa50e43b44a049905a4a4cb73388b823fac2f82091f13"
 }

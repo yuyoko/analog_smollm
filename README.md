@@ -84,3 +84,9 @@ Outputs include best_model.pt, last_model.pt, configuration and metrics.json per
 Hugging Face supplies model implementations, and AIHWKit-Lightning supplies analog linear layers. IBM source attribution and license for the PCM adaptation are retained in THIRD_PARTY_LICENSES.txt. The project implements activation behavior, calibration, controlled comparisons and reporting with AI coding assistance reviewed by the authors.
 
 The archive contains source and instructions. Data, checkpoints, environments, caches, credentials and logs are excluded. Core Python source files preserve the line numbering cited in the report. Historical scripts may refer to legacy output locations; run_final_submission.sh is the entry point for the final experiments.
+
+## Reproducibility scope
+
+The final launcher now includes report-figure generation. Model and corpus revisions in prepare_base_corpus.py are pinned to the recorded experiments. To regenerate the final report figures after training, run `bash scripts/render_final_report.sh`; output is written to report_figures/.
+
+Existing regression tests passed in the submitted source directory. A complete fresh-install GPU reproduction has not been run. The main launcher covers the twelve final offline students, their before/after and cross-deployment metrics, and final report figures. Historical exploratory runs and their human decisions are described in the report; they are not replayed by this launcher. Floating-point kernels, GPU type, and dependency versions can change exact scores. W&B login requires the user's own credentials.

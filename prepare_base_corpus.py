@@ -36,8 +36,8 @@ def main():
     from datasets import load_dataset
     from huggingface_hub import HfApi
     from transformers import AutoTokenizer
-    api=HfApi();model_rev=api.model_info(MODEL).sha
-    fineweb_rev=api.dataset_info(DATASET).sha;wiki_rev=api.dataset_info('Salesforce/wikitext').sha
+    model_rev='93efa2f097d58c2a74874c7e644dbc9b0cee75a2'
+    fineweb_rev='3ba9d605774198c5868892d7a8deda78031a781f';wiki_rev='b08601e04326c79dfdd32d625aee71d232d685c3'
     tok=AutoTokenizer.from_pretrained(MODEL,revision=model_rev)
     rows=load_dataset(DATASET,CONFIG,revision=fineweb_rev,split='train',streaming=True).shuffle(seed=42,buffer_size=10000)
     print(f'Packing {a.train_blocks * 4096:,} training tokens from FineWeb (streaming)...',flush=True)
